@@ -5,11 +5,11 @@ cd -P -- "$(dirname -- "$0")"
 
 trap 'rm -r sqlite-autoconf-*' EXIT
 
-curl -#fOL "https://sqlite.org/2026/sqlite-autoconf-3540100.tar.gz"
+curl -#fOL "https://sqlite.org/2026/sqlite-autoconf-3550000.tar.gz"
 
 # Verify download.
 if hash=$(openssl dgst -sha3-256 sqlite-autoconf-*.tar.gz); then
-  if ! [[ $hash =~ b6ced585c750916b1052667239a12c25a7ff34e7f06e1e6e01ecb0427657d9c4 ]]; then
+  if ! [[ $hash =~ 21ba795069fe2197759d1622c281c299e1953c6640c327bc5604e2b0a8367a27 ]]; then
     echo $hash
     exit 1
   fi
@@ -21,7 +21,7 @@ mv sqlite-autoconf-*/sqlite3.c .
 mv sqlite-autoconf-*/sqlite3.h .
 mv sqlite-autoconf-*/sqlite3ext.h .
 
-GITHUB_TAG="https://github.com/sqlite/sqlite/raw/version-3.54.1"
+GITHUB_TAG="https://github.com/sqlite/sqlite/raw/version-3.55.0"
 
 mkdir -p ext/
 cd ext/

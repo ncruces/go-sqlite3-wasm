@@ -99,10 +99,14 @@ sqlite3_finalize
 sqlite3_free
 sqlite3_get_autocommit
 sqlite3_get_auxdata
+sqlite3_get_clientdata
 sqlite3_hard_heap_limit64
 sqlite3_interrupt
 sqlite3_invoke_busy_handler_go
 sqlite3_is_interrupted
+sqlite3_keyword_check
+sqlite3_keyword_count
+sqlite3_keyword_name
 sqlite3_last_insert_rowid
 sqlite3_libversion
 sqlite3_libversion_number
@@ -142,6 +146,7 @@ sqlite3_result_int64
 sqlite3_result_null
 sqlite3_result_pointer
 sqlite3_result_pointer_go
+sqlite3_result_str
 sqlite3_result_subtype
 sqlite3_result_text
 sqlite3_result_text_go
@@ -153,6 +158,7 @@ sqlite3_rollback_hook_go
 sqlite3_set_authorizer_go
 sqlite3_set_auxdata
 sqlite3_set_auxdata_go
+sqlite3_set_clientdata
 sqlite3_set_errmsg
 sqlite3_set_last_insert_rowid
 sqlite3_sleep

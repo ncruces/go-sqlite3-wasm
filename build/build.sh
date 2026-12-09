@@ -21,6 +21,7 @@ go tool libc-gen -c-out "$ROOT/libc"
 	-mextended-const -mtail-call \
 	-mwide-arithmetic \
 	-Wl,--stack-first \
+	-Wl,-z,stack-size=524288 \
 	-Wl,--export-table \
 	-Wl,--import-memory \
 	-Wl,--import-undefined \
